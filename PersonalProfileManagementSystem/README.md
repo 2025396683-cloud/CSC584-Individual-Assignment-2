@@ -141,25 +141,28 @@ Screenshots of the application will be included below.
 
 
 1\. Main Profile Form
-![Main Profile Form](screenshot/Main%20Form.png)
+![Main Profile Form](screenshot/Main%20Profile%20Form.png)
 
 2\. Submitted Profile Information
-![Submitted Profile Information](screenshot/Submitted%20Profile.png)
+![Submitted Profile Information](screenshot/Submitted%20Profile%20Information.png)
 
 3\. View All Student Profiles
 ![View All Student Profiles](screenshot/View%20All%20Student%20Profiles%20.png)
 
 4\. Filter Profiles by Programme
-![Filter Profiles by Programme](screenshot/Filter%20by%20Programme.png)
+![Filter Profiles by Programme](screenshot/Filter%20Profile%20by%20Programme.png)
 
 5\. Filter Profiles by Hobbies
-![Filter Profiles by Hobbies](screenshot/Filter%20by%20Hobbies.png)
+![Filter Profiles by Hobbies](screenshot/Filter%20Profile%20by%20Hobbies.png)
 
 6\. Filter combined by Programme and Hobbies
-![Filter Combined by Programme and Hobbies](screenshot/Filtering%20by%20both.png)
+![Filter Combined](screenshot/Filter%20combined%20by%20Programme%20and%20Hobbies.png)
 	
 7\. Filter Profiles with No Matching Results
-![Filter Profiles with No Matching Results](screenshot/No%20Matching%20results.png)
+![No Matching Results](screenshot/Filter%20Profiles%20with%20No%20Matching%20Results.png)
+
+8\. Personal Profile Form
+![Personal Profile Form](screenshot/Personal%20Profile%20Form%20.png)
 
 ##### **7.0 Conclusion**
 
