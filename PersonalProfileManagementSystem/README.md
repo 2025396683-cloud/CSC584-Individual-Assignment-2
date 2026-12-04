@@ -162,7 +162,7 @@ Screenshots of the application will be included below.
 ![No Matching Results](screenshot/Filter%20Profiles%20with%20No%20Matching%20Results.png)
 
 8\. Personal Profile Form
-![Personal Profile Form](screenshot/Personal%20Profile%20Form%20.png)
+![Personal Profile Form](screenshot/Personal%20Profile%20Form.png)
 
 ##### **7.0 Conclusion**
 
