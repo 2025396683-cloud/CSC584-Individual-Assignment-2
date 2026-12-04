@@ -147,7 +147,7 @@ Screenshots of the application will be included below.
 ![Submitted Profile Information](screenshot/Submitted%20Profile.png)
 
 3\. View All Student Profiles
-![View All Student Profiles](screenshot/View%20All%20Student%20Profiles.png)
+![View All Student Profiles](screenshot/View%20All%20Student%20Profiles%20.png)
 
 4\. Filter Profiles by Programme
 ![Filter Profiles by Programme](screenshot/Filter%20by%20Programme.png)
