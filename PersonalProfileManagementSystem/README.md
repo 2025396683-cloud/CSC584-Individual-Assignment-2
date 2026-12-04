@@ -108,7 +108,7 @@ The SQL database creation script is provided in `database.sql`.
 
 ##### **5.0 MODEL-VIEW-CONTROLLER (MVC) Architecture**
 
-The Personal Profile Management System is designed using Model-View-Controller (MVC) architecture, which organizes the components and de-couples responsibilities in the application. The MVC architecture has the following parts:
+The Personal Profile Management System is designed using Model-View-Controller (MVC) architecture, which organizes the components and has a separate responsibilities in the application. The MVC architecture has the following parts:
 
 
 
